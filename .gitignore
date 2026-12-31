@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+data/*
+!data/.gitkeep
+
+# Outputs and logs
+output/*
+!output/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# ML artifacts
+mlruns/
+mlartifacts/
+models/
+
+# Docker
+.docker/
+
+# IDE and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
