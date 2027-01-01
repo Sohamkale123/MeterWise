@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -14,12 +15,17 @@ env/
 .env.*
 !.env.example
 
+# Testing
+.pytest_cache/
+
 # Jupyter
 .ipynb_checkpoints/
 
 # Data files
 data/*
 !data/.gitkeep
+data/raw/
+data/clean/
 
 # Outputs and logs
 output/*
